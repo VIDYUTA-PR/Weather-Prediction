@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="png" href="img/icon.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Weather Search</title>
+</head>
+<body>
+  <div id="screen">
+
+    <h3>Search For City</h3>
+
+    <div class="search">
+        <div class="search-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <input class="searchinput" type="text" placeholder="Search for city">
+    </div>
+
+
+    <div class="city-name">
+      <i class="fa-solid fa-map-pin"></i>
+      <h1 class="searched-city">City</h1>
+    </div>
+
+    <div class="weather-icon-css">
+      <img class="searched-weather-icon" src="img/sun.png" />
+    </div>
+
+    <div class="weather-description">
+      <div class="show-metric searched-temp">0°</div>
+      <div class="weather-details">
+        <div class="weather-main searched-description">-</div>
+        <div class="h-f">
+          <div class="show-humidity">H: <span class="searched-humidity">0</span></div> ||
+          <div class="show-humidity">F: <span class="searched-feels">0</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="forcasts-box">
+      <div class="today-forecast">
+        <h4>TODAY</h4>
+        <div class="weather-icon-today">
+          <img class="searched-today-icon" src="img/sun.png" />
+        </div>
+        <div class="temp-today">
+          <span class="searched-min">0°</span> / <span class="searched-max">0°</span>
+        </div>
+        <div class="weather-main-today searched-description">-</div>
+      </div>
+
+      <div class="future-forecast">
+        <h5>6-DAYS FORECAST</h5>
+        <div id="future-forecast-box"></div>
+      </div>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html"><i class="fa-solid fa-location-arrow"></i></a></li>
+        <li><a class="active" href="search.html"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+        <li><a href="world.html"><i class="fa-solid fa-earth-americas"></i></a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <script src="js/search.js"></script>
+</body>
+</html>
